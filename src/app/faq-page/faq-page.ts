@@ -212,7 +212,7 @@ export class FaqPage {
             {
               question: 'Do you do colour tattoos?',
               answer:
-                'Most of my work is black and grey, but colour can be discussed at your consultation.',
+                "It depends on the design. Send your idea through the appointment form and we'll talk it through at your consultation.",
             },
             {
               question: 'Do you do cover-ups?',

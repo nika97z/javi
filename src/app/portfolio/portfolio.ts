@@ -31,14 +31,14 @@ export class Portfolio {
     'linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url(filer.jpg)';
 
   images: PortfolioImage[] = [
-    { src: 'for_portfolio/javi_tattoos-01-reel-cover-pinned-DRkX2VoD5AD.jpg', alt: 'Tattoo by Javi' },
-    { src: 'for_portfolio/javi_tattoos-02-reel-cover-pinned-CjXHp_ygrNP.jpg', alt: 'Tattoo by Javi' },
-    { src: 'for_portfolio/javi_tattoos-03-reel-cover-pinned-CZv9gMgASlB.jpg', alt: 'Tattoo by Javi' },
-    { src: 'for_portfolio/javi_tattoos-06-reel-cover-DgdRvT5PQS4.jpg', alt: 'Tattoo by Javi' },
-    { src: 'for_portfolio/javi_tattoos-08-reel-cover-DgLnQ_1yiiJ.jpg', alt: 'Tattoo by Javi' },
-    { src: 'for_portfolio/javi_tattoos-09-reel-cover-Df-7JHwPXpc.jpg', alt: 'Tattoo by Javi' },
-    { src: 'for_portfolio/javi_tattoos-11-reel-cover-Dfx5C2JvzZ8.jpg', alt: 'Tattoo by Javi' },
-    { src: 'for_portfolio/javi_tattoos-12-reel-cover-DfXfxvtvwP6.jpg', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_468253966_1110112097165464_1918442110342600137_n.webp', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_499533629_1650759978906534_4876865809555339883_n.webp', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_503341468_725164356525023_4291561243709148109_n.webp', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_503535279_687606560575181_8985122747016912541_n.webp', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_639996263_2025388641740844_3222133595136004482_n.webp', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_656282784_1634857474316361_6397114779405345207_n.webp', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_871103255_2141990086755842_6891364273443787662_n.webp', alt: 'Tattoo by Javi' },
+    { src: 'for_portfolio/SaveClip.me_935705035_18658173655020594_4406273072205709222_n.webp', alt: 'Tattoo by Javi' },
   ];
 
   displayedImages = computed(() => {
